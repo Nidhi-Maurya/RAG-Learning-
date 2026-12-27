@@ -1,0 +1,22 @@
+[
+  {
+    "question": "What information should an incident ticket contain?",
+    "answer": "Record the affected service, symptoms, scope, start time, priority, business impact, evidence, troubleshooting, communication, owner, and next update."
+  },
+  {
+    "question": "What is the difference between an incident and a problem?",
+    "answer": "An incident is an interruption or reduction in service quality. A problem is the underlying cause or potential cause of one or more incidents."
+  },
+  {
+    "question": "Why are idempotency keys useful?",
+    "answer": "They help prevent duplicate processing when a client retries a request after a timeout or uncertain response."
+  },
+  {
+    "question": "What should a rollback plan include?",
+    "answer": "It should define rollback triggers, the approved reversal steps, validation checks, ownership, communication, and expected recovery behaviour."
+  },
+  {
+    "question": "What is the purpose of reconciliation?",
+    "answer": "It compares records across systems that should agree and helps identify timing differences, duplicates, reversals, mapping errors, or missing records."
+  }
+]

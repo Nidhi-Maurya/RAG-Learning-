@@ -1,0 +1,261 @@
+﻿article_id,category,title,content,keywords
+KB-001,IT Service Management,Incident Management,"Incident management restores a service to normal operation as quickly as possible while reducing business impact. A useful incident record captures the affected service, symptoms, start time, scope, priority, business impact, troubleshooting already performed, and communication history. The support engineer should distinguish an incident from a service request and a problem. An incident is an unplanned interruption or reduction in service quality; a request is a standard user need; a problem is the underlying cause of one or more incidents.
+
+Practical workflow: First define the question and identify the system of record. Capture relevant identifiers and timestamps. Compare expected behaviour with observed behaviour. Gather evidence from approved dashboards, application logs, database records, and change history. Document each check and its result. If the issue is unresolved, state what is known, what remains unknown, the business impact, the next owner, and the next update time.
+
+Example scenario: A user reports that a request is taking longer than usual. Confirm whether the issue affects one user, one location, one transaction type, or all users. Check service health and recent changes. Compare successful and unsuccessful requests using correlation identifiers. Look for elevated latency, timeouts, dependency errors, and resource saturation. Do not make production changes without authorization. After recovery, verify the user journey and record the evidence.
+
+Good practice checklist:
+1. Use approved access and follow change controls.
+2. Record timestamps with timezone and preserve reference identifiers.
+3. Separate facts, assumptions, and hypotheses.
+4. Communicate in concise, audience-appropriate language.
+5. Validate the outcome and update the knowledge base.
+6. Protect customer, employee, and confidential information.","incident, management"
+KB-002,IT Service Management,Problem Management,"Problem management investigates underlying causes and prevents recurrence. A practical investigation builds a timeline, compares affected and unaffected transactions, checks recent changes, reviews logs and metrics, and tests plausible causes. A root-cause analysis should separate the trigger, contributing conditions, detection gap, and corrective action. Avoid declaring a root cause until evidence supports it.
+
+Practical workflow: First define the question and identify the system of record. Capture relevant identifiers and timestamps. Compare expected behaviour with observed behaviour. Gather evidence from approved dashboards, application logs, database records, and change history. Document each check and its result. If the issue is unresolved, state what is known, what remains unknown, the business impact, the next owner, and the next update time.
+
+Example scenario: A user reports that a request is taking longer than usual. Confirm whether the issue affects one user, one location, one transaction type, or all users. Check service health and recent changes. Compare successful and unsuccessful requests using correlation identifiers. Look for elevated latency, timeouts, dependency errors, and resource saturation. Do not make production changes without authorization. After recovery, verify the user journey and record the evidence.
+
+Good practice checklist:
+1. Use approved access and follow change controls.
+2. Record timestamps with timezone and preserve reference identifiers.
+3. Separate facts, assumptions, and hypotheses.
+4. Communicate in concise, audience-appropriate language.
+5. Validate the outcome and update the knowledge base.
+6. Protect customer, employee, and confidential information.","problem, management"
+KB-003,IT Service Management,Change Management,"A controlled change includes a clear objective, scope, risk assessment, implementation plan, validation steps, communication plan, and rollback procedure. Changes should be reviewed by the appropriate authority and scheduled to reduce business disruption. After implementation, record actual results, deviations, and follow-up actions.
+
+Practical workflow: First define the question and identify the system of record. Capture relevant identifiers and timestamps. Compare expected behaviour with observed behaviour. Gather evidence from approved dashboards, application logs, database records, and change history. Document each check and its result. If the issue is unresolved, state what is known, what remains unknown, the business impact, the next owner, and the next update time.
+
+Example scenario: A user reports that a request is taking longer than usual. Confirm whether the issue affects one user, one location, one transaction type, or all users. Check service health and recent changes. Compare successful and unsuccessful requests using correlation identifiers. Look for elevated latency, timeouts, dependency errors, and resource saturation. Do not make production changes without authorization. After recovery, verify the user journey and record the evidence.
+
+Good practice checklist:
+1. Use approved access and follow change controls.
+2. Record timestamps with timezone and preserve reference identifiers.
+3. Separate facts, assumptions, and hypotheses.
+4. Communicate in concise, audience-appropriate language.
+5. Validate the outcome and update the knowledge base.
+6. Protect customer, employee, and confidential information.","change, management"
+KB-004,IT Service Management,Service Level Management,"A service-level agreement defines measurable expectations such as availability, response time, restoration time, and support coverage. Teams should understand which clock is measured, when pauses are permitted, and how priority is assigned. A useful operational report shows performance, breaches, trends, causes, and actions rather than only raw ticket counts.
+
+Practical workflow: First define the question and identify the system of record. Capture relevant identifiers and timestamps. Compare expected behaviour with observed behaviour. Gather evidence from approved dashboards, application logs, database records, and change history. Document each check and its result. If the issue is unresolved, state what is known, what remains unknown, the business impact, the next owner, and the next update time.
+
+Example scenario: A user reports that a request is taking longer than usual. Confirm whether the issue affects one user, one location, one transaction type, or all users. Check service health and recent changes. Compare successful and unsuccessful requests using correlation identifiers. Look for elevated latency, timeouts, dependency errors, and resource saturation. Do not make production changes without authorization. After recovery, verify the user journey and record the evidence.
+
+Good practice checklist:
+1. Use approved access and follow change controls.
+2. Record timestamps with timezone and preserve reference identifiers.
+3. Separate facts, assumptions, and hypotheses.
+4. Communicate in concise, audience-appropriate language.
+5. Validate the outcome and update the knowledge base.
+6. Protect customer, employee, and confidential information.","service, level, management"
+KB-005,Database and SQL Fundamentals,Relational Data,"A relational database stores data in tables composed of rows and columns. A primary key uniquely identifies a row. A foreign key represents a relationship and helps preserve referential integrity. Normalization reduces unnecessary duplication, while indexes can improve retrieval at the cost of storage and write overhead.
+
+Practical workflow: First define the question and identify the system of record. Capture relevant identifiers and timestamps. Compare expected behaviour with observed behaviour. Gather evidence from approved dashboards, application logs, database records, and change history. Document each check and its result. If the issue is unresolved, state what is known, what remains unknown, the business impact, the next owner, and the next update time.
+
+Example scenario: A user reports that a request is taking longer than usual. Confirm whether the issue affects one user, one location, one transaction type, or all users. Check service health and recent changes. Compare successful and unsuccessful requests using correlation identifiers. Look for elevated latency, timeouts, dependency errors, and resource saturation. Do not make production changes without authorization. After recovery, verify the user journey and record the evidence.
+
+Good practice checklist:
+1. Use approved access and follow change controls.
+2. Record timestamps with timezone and preserve reference identifiers.
+3. Separate facts, assumptions, and hypotheses.
+4. Communicate in concise, audience-appropriate language.
+5. Validate the outcome and update the knowledge base.
+6. Protect customer, employee, and confidential information.","relational, data"
+KB-006,Database and SQL Fundamentals,Query Design,"A readable SQL query uses explicit column names, clear joins, meaningful aliases, and deliberate filters. WHERE filters rows before grouping; HAVING filters groups after aggregation. LEFT JOIN preserves rows from the left table even when no matching right-side row exists. Always consider null values and duplicate-producing joins.
+
+Practical workflow: First define the question and identify the system of record. Capture relevant identifiers and timestamps. Compare expected behaviour with observed behaviour. Gather evidence from approved dashboards, application logs, database records, and change history. Document each check and its result. If the issue is unresolved, state what is known, what remains unknown, the business impact, the next owner, and the next update time.
+
+Example scenario: A user reports that a request is taking longer than usual. Confirm whether the issue affects one user, one location, one transaction type, or all users. Check service health and recent changes. Compare successful and unsuccessful requests using correlation identifiers. Look for elevated latency, timeouts, dependency errors, and resource saturation. Do not make production changes without authorization. After recovery, verify the user journey and record the evidence.
+
+Good practice checklist:
+1. Use approved access and follow change controls.
+2. Record timestamps with timezone and preserve reference identifiers.
+3. Separate facts, assumptions, and hypotheses.
+4. Communicate in concise, audience-appropriate language.
+5. Validate the outcome and update the knowledge base.
+6. Protect customer, employee, and confidential information.","query, design"
+KB-007,Database and SQL Fundamentals,Transactions,"A transaction groups related operations into a single logical unit. ACID describes atomicity, consistency, isolation, and durability. Applications should keep transactions focused, handle errors, and retry only when the operation is safe to retry. Idempotency keys can prevent duplicate processing when clients repeat a request after a timeout.
+
+Practical workflow: First define the question and identify the system of record. Capture relevant identifiers and timestamps. Compare expected behaviour with observed behaviour. Gather evidence from approved dashboards, application logs, database records, and change history. Document each check and its result. If the issue is unresolved, state what is known, what remains unknown, the business impact, the next owner, and the next update time.
+
+Example scenario: A user reports that a request is taking longer than usual. Confirm whether the issue affects one user, one location, one transaction type, or all users. Check service health and recent changes. Compare successful and unsuccessful requests using correlation identifiers. Look for elevated latency, timeouts, dependency errors, and resource saturation. Do not make production changes without authorization. After recovery, verify the user journey and record the evidence.
+
+Good practice checklist:
+1. Use approved access and follow change controls.
+2. Record timestamps with timezone and preserve reference identifiers.
+3. Separate facts, assumptions, and hypotheses.
+4. Communicate in concise, audience-appropriate language.
+5. Validate the outcome and update the knowledge base.
+6. Protect customer, employee, and confidential information.",transactions
+KB-008,Database and SQL Fundamentals,Performance,"Database performance analysis starts with the actual query, execution plan, row counts, indexes, and wait patterns. Avoid assuming that an index is always beneficial. Selective predicates, suitable composite indexes, updated statistics, and smaller result sets can help. Measure before and after each change.
+
+Practical workflow: First define the question and identify the system of record. Capture relevant identifiers and timestamps. Compare expected behaviour with observed behaviour. Gather evidence from approved dashboards, application logs, database records, and change history. Document each check and its result. If the issue is unresolved, state what is known, what remains unknown, the business impact, the next owner, and the next update time.
+
+Example scenario: A user reports that a request is taking longer than usual. Confirm whether the issue affects one user, one location, one transaction type, or all users. Check service health and recent changes. Compare successful and unsuccessful requests using correlation identifiers. Look for elevated latency, timeouts, dependency errors, and resource saturation. Do not make production changes without authorization. After recovery, verify the user journey and record the evidence.
+
+Good practice checklist:
+1. Use approved access and follow change controls.
+2. Record timestamps with timezone and preserve reference identifiers.
+3. Separate facts, assumptions, and hypotheses.
+4. Communicate in concise, audience-appropriate language.
+5. Validate the outcome and update the knowledge base.
+6. Protect customer, employee, and confidential information.",performance
+KB-009,Cloud and Infrastructure,Cloud Concepts,"Cloud computing provides on-demand access to compute, storage, networking, and managed services. Responsibility is shared: the provider secures the underlying cloud infrastructure, while customers remain responsible for areas such as identity, data configuration, network rules, and application security.
+
+Practical workflow: First define the question and identify the system of record. Capture relevant identifiers and timestamps. Compare expected behaviour with observed behaviour. Gather evidence from approved dashboards, application logs, database records, and change history. Document each check and its result. If the issue is unresolved, state what is known, what remains unknown, the business impact, the next owner, and the next update time.
+
+Example scenario: A user reports that a request is taking longer than usual. Confirm whether the issue affects one user, one location, one transaction type, or all users. Check service health and recent changes. Compare successful and unsuccessful requests using correlation identifiers. Look for elevated latency, timeouts, dependency errors, and resource saturation. Do not make production changes without authorization. After recovery, verify the user journey and record the evidence.
+
+Good practice checklist:
+1. Use approved access and follow change controls.
+2. Record timestamps with timezone and preserve reference identifiers.
+3. Separate facts, assumptions, and hypotheses.
+4. Communicate in concise, audience-appropriate language.
+5. Validate the outcome and update the knowledge base.
+6. Protect customer, employee, and confidential information.","cloud, concepts"
+KB-010,Cloud and Infrastructure,Monitoring,"Monitoring combines metrics, logs, traces, and events. Metrics show numerical trends such as latency, error rate, throughput, and resource use. Logs provide event detail. Traces connect work across services. Alerts should be actionable, have an owner, and include a runbook or next step.
+
+Practical workflow: First define the question and identify the system of record. Capture relevant identifiers and timestamps. Compare expected behaviour with observed behaviour. Gather evidence from approved dashboards, application logs, database records, and change history. Document each check and its result. If the issue is unresolved, state what is known, what remains unknown, the business impact, the next owner, and the next update time.
+
+Example scenario: A user reports that a request is taking longer than usual. Confirm whether the issue affects one user, one location, one transaction type, or all users. Check service health and recent changes. Compare successful and unsuccessful requests using correlation identifiers. Look for elevated latency, timeouts, dependency errors, and resource saturation. Do not make production changes without authorization. After recovery, verify the user journey and record the evidence.
+
+Good practice checklist:
+1. Use approved access and follow change controls.
+2. Record timestamps with timezone and preserve reference identifiers.
+3. Separate facts, assumptions, and hypotheses.
+4. Communicate in concise, audience-appropriate language.
+5. Validate the outcome and update the knowledge base.
+6. Protect customer, employee, and confidential information.",monitoring
+KB-011,Cloud and Infrastructure,Deployment,"A deployment pipeline typically validates code, runs tests, builds an artifact, performs security checks, and promotes the artifact through environments. A safe release uses health checks, gradual rollout where possible, clear ownership, and a tested rollback strategy.
+
+Practical workflow: First define the question and identify the system of record. Capture relevant identifiers and timestamps. Compare expected behaviour with observed behaviour. Gather evidence from approved dashboards, application logs, database records, and change history. Document each check and its result. If the issue is unresolved, state what is known, what remains unknown, the business impact, the next owner, and the next update time.
+
+Example scenario: A user reports that a request is taking longer than usual. Confirm whether the issue affects one user, one location, one transaction type, or all users. Check service health and recent changes. Compare successful and unsuccessful requests using correlation identifiers. Look for elevated latency, timeouts, dependency errors, and resource saturation. Do not make production changes without authorization. After recovery, verify the user journey and record the evidence.
+
+Good practice checklist:
+1. Use approved access and follow change controls.
+2. Record timestamps with timezone and preserve reference identifiers.
+3. Separate facts, assumptions, and hypotheses.
+4. Communicate in concise, audience-appropriate language.
+5. Validate the outcome and update the knowledge base.
+6. Protect customer, employee, and confidential information.",deployment
+KB-012,Cloud and Infrastructure,Security Basics,"Apply least privilege, protect secrets, encrypt sensitive data in transit and at rest, patch dependencies, and audit access. Separate production credentials from development credentials. Avoid placing passwords or tokens in source control, logs, screenshots, or support tickets.
+
+Practical workflow: First define the question and identify the system of record. Capture relevant identifiers and timestamps. Compare expected behaviour with observed behaviour. Gather evidence from approved dashboards, application logs, database records, and change history. Document each check and its result. If the issue is unresolved, state what is known, what remains unknown, the business impact, the next owner, and the next update time.
+
+Example scenario: A user reports that a request is taking longer than usual. Confirm whether the issue affects one user, one location, one transaction type, or all users. Check service health and recent changes. Compare successful and unsuccessful requests using correlation identifiers. Look for elevated latency, timeouts, dependency errors, and resource saturation. Do not make production changes without authorization. After recovery, verify the user journey and record the evidence.
+
+Good practice checklist:
+1. Use approved access and follow change controls.
+2. Record timestamps with timezone and preserve reference identifiers.
+3. Separate facts, assumptions, and hypotheses.
+4. Communicate in concise, audience-appropriate language.
+5. Validate the outcome and update the knowledge base.
+6. Protect customer, employee, and confidential information.","security, basics"
+KB-013,Banking Operations and Digital Payments,Payment Lifecycle,"A digital payment commonly moves through initiation, authentication, authorization, processing, clearing, settlement, and customer notification. The exact flow varies by payment rail and institution. A pending status does not always mean failure; the support team should verify the transaction reference and authoritative system state before advising a customer.
+
+Practical workflow: First define the question and identify the system of record. Capture relevant identifiers and timestamps. Compare expected behaviour with observed behaviour. Gather evidence from approved dashboards, application logs, database records, and change history. Document each check and its result. If the issue is unresolved, state what is known, what remains unknown, the business impact, the next owner, and the next update time.
+
+Example scenario: A user reports that a request is taking longer than usual. Confirm whether the issue affects one user, one location, one transaction type, or all users. Check service health and recent changes. Compare successful and unsuccessful requests using correlation identifiers. Look for elevated latency, timeouts, dependency errors, and resource saturation. Do not make production changes without authorization. After recovery, verify the user journey and record the evidence.
+
+Good practice checklist:
+1. Use approved access and follow change controls.
+2. Record timestamps with timezone and preserve reference identifiers.
+3. Separate facts, assumptions, and hypotheses.
+4. Communicate in concise, audience-appropriate language.
+5. Validate the outcome and update the knowledge base.
+6. Protect customer, employee, and confidential information.","payment, lifecycle"
+KB-014,Banking Operations and Digital Payments,Reconciliation,"Reconciliation compares records from systems that should agree, such as a channel, payment switch, ledger, and settlement report. Differences may arise from timing, duplicate messages, reversals, mapping errors, or incomplete files. Investigations should preserve reference IDs, timestamps, amounts, currencies, and status transitions.
+
+Practical workflow: First define the question and identify the system of record. Capture relevant identifiers and timestamps. Compare expected behaviour with observed behaviour. Gather evidence from approved dashboards, application logs, database records, and change history. Document each check and its result. If the issue is unresolved, state what is known, what remains unknown, the business impact, the next owner, and the next update time.
+
+Example scenario: A user reports that a request is taking longer than usual. Confirm whether the issue affects one user, one location, one transaction type, or all users. Check service health and recent changes. Compare successful and unsuccessful requests using correlation identifiers. Look for elevated latency, timeouts, dependency errors, and resource saturation. Do not make production changes without authorization. After recovery, verify the user journey and record the evidence.
+
+Good practice checklist:
+1. Use approved access and follow change controls.
+2. Record timestamps with timezone and preserve reference identifiers.
+3. Separate facts, assumptions, and hypotheses.
+4. Communicate in concise, audience-appropriate language.
+5. Validate the outcome and update the knowledge base.
+6. Protect customer, employee, and confidential information.",reconciliation
+KB-015,Banking Operations and Digital Payments,Fraud Controls,"Fraud controls can include velocity limits, device signals, behavioural patterns, transaction monitoring, and step-up authentication. Controls should be proportionate and explainable. A flagged transaction requires review under the institution's approved process; a flag alone is not proof of fraud.
+
+Practical workflow: First define the question and identify the system of record. Capture relevant identifiers and timestamps. Compare expected behaviour with observed behaviour. Gather evidence from approved dashboards, application logs, database records, and change history. Document each check and its result. If the issue is unresolved, state what is known, what remains unknown, the business impact, the next owner, and the next update time.
+
+Example scenario: A user reports that a request is taking longer than usual. Confirm whether the issue affects one user, one location, one transaction type, or all users. Check service health and recent changes. Compare successful and unsuccessful requests using correlation identifiers. Look for elevated latency, timeouts, dependency errors, and resource saturation. Do not make production changes without authorization. After recovery, verify the user journey and record the evidence.
+
+Good practice checklist:
+1. Use approved access and follow change controls.
+2. Record timestamps with timezone and preserve reference identifiers.
+3. Separate facts, assumptions, and hypotheses.
+4. Communicate in concise, audience-appropriate language.
+5. Validate the outcome and update the knowledge base.
+6. Protect customer, employee, and confidential information.","fraud, controls"
+KB-016,Banking Operations and Digital Payments,Operational Resilience,"Resilient banking operations rely on redundancy, tested recovery procedures, clear incident command, secure backups, and communication plans. Recovery objectives define acceptable data loss and service restoration time. Exercises should test people, processes, and technology together.
+
+Practical workflow: First define the question and identify the system of record. Capture relevant identifiers and timestamps. Compare expected behaviour with observed behaviour. Gather evidence from approved dashboards, application logs, database records, and change history. Document each check and its result. If the issue is unresolved, state what is known, what remains unknown, the business impact, the next owner, and the next update time.
+
+Example scenario: A user reports that a request is taking longer than usual. Confirm whether the issue affects one user, one location, one transaction type, or all users. Check service health and recent changes. Compare successful and unsuccessful requests using correlation identifiers. Look for elevated latency, timeouts, dependency errors, and resource saturation. Do not make production changes without authorization. After recovery, verify the user journey and record the evidence.
+
+Good practice checklist:
+1. Use approved access and follow change controls.
+2. Record timestamps with timezone and preserve reference identifiers.
+3. Separate facts, assumptions, and hypotheses.
+4. Communicate in concise, audience-appropriate language.
+5. Validate the outcome and update the knowledge base.
+6. Protect customer, employee, and confidential information.","operational, resilience"
+KB-017,Data Literacy and Analytics,Data Quality,"Useful data is accurate, complete, consistent, timely, valid, and unique where uniqueness is expected. Define each field, document its source, and establish validation rules. Track missing values, duplicates, outliers, and unexpected category changes.
+
+Practical workflow: First define the question and identify the system of record. Capture relevant identifiers and timestamps. Compare expected behaviour with observed behaviour. Gather evidence from approved dashboards, application logs, database records, and change history. Document each check and its result. If the issue is unresolved, state what is known, what remains unknown, the business impact, the next owner, and the next update time.
+
+Example scenario: A user reports that a request is taking longer than usual. Confirm whether the issue affects one user, one location, one transaction type, or all users. Check service health and recent changes. Compare successful and unsuccessful requests using correlation identifiers. Look for elevated latency, timeouts, dependency errors, and resource saturation. Do not make production changes without authorization. After recovery, verify the user journey and record the evidence.
+
+Good practice checklist:
+1. Use approved access and follow change controls.
+2. Record timestamps with timezone and preserve reference identifiers.
+3. Separate facts, assumptions, and hypotheses.
+4. Communicate in concise, audience-appropriate language.
+5. Validate the outcome and update the knowledge base.
+6. Protect customer, employee, and confidential information.","data, quality"
+KB-018,Data Literacy and Analytics,Exploratory Analysis,"Exploratory data analysis uses summaries and visualizations to understand distributions, relationships, missingness, and unusual observations. Start with a question, inspect the data dictionary, and avoid interpreting correlation as causation.
+
+Practical workflow: First define the question and identify the system of record. Capture relevant identifiers and timestamps. Compare expected behaviour with observed behaviour. Gather evidence from approved dashboards, application logs, database records, and change history. Document each check and its result. If the issue is unresolved, state what is known, what remains unknown, the business impact, the next owner, and the next update time.
+
+Example scenario: A user reports that a request is taking longer than usual. Confirm whether the issue affects one user, one location, one transaction type, or all users. Check service health and recent changes. Compare successful and unsuccessful requests using correlation identifiers. Look for elevated latency, timeouts, dependency errors, and resource saturation. Do not make production changes without authorization. After recovery, verify the user journey and record the evidence.
+
+Good practice checklist:
+1. Use approved access and follow change controls.
+2. Record timestamps with timezone and preserve reference identifiers.
+3. Separate facts, assumptions, and hypotheses.
+4. Communicate in concise, audience-appropriate language.
+5. Validate the outcome and update the knowledge base.
+6. Protect customer, employee, and confidential information.","exploratory, analysis"
+KB-019,Data Literacy and Analytics,Reporting,"A good operational dashboard makes the intended decision obvious. Show a small number of meaningful indicators, clear definitions, time windows, filters, and data freshness. Include context and annotate known events that explain changes in the trend.
+
+Practical workflow: First define the question and identify the system of record. Capture relevant identifiers and timestamps. Compare expected behaviour with observed behaviour. Gather evidence from approved dashboards, application logs, database records, and change history. Document each check and its result. If the issue is unresolved, state what is known, what remains unknown, the business impact, the next owner, and the next update time.
+
+Example scenario: A user reports that a request is taking longer than usual. Confirm whether the issue affects one user, one location, one transaction type, or all users. Check service health and recent changes. Compare successful and unsuccessful requests using correlation identifiers. Look for elevated latency, timeouts, dependency errors, and resource saturation. Do not make production changes without authorization. After recovery, verify the user journey and record the evidence.
+
+Good practice checklist:
+1. Use approved access and follow change controls.
+2. Record timestamps with timezone and preserve reference identifiers.
+3. Separate facts, assumptions, and hypotheses.
+4. Communicate in concise, audience-appropriate language.
+5. Validate the outcome and update the knowledge base.
+6. Protect customer, employee, and confidential information.",reporting
+KB-020,Data Literacy and Analytics,Privacy,"Collect only data needed for a defined purpose, restrict access, set retention periods, and remove or mask identifiers when they are not required. Test exports for accidental personal information before sharing them.
+
+Practical workflow: First define the question and identify the system of record. Capture relevant identifiers and timestamps. Compare expected behaviour with observed behaviour. Gather evidence from approved dashboards, application logs, database records, and change history. Document each check and its result. If the issue is unresolved, state what is known, what remains unknown, the business impact, the next owner, and the next update time.
+
+Example scenario: A user reports that a request is taking longer than usual. Confirm whether the issue affects one user, one location, one transaction type, or all users. Check service health and recent changes. Compare successful and unsuccessful requests using correlation identifiers. Look for elevated latency, timeouts, dependency errors, and resource saturation. Do not make production changes without authorization. After recovery, verify the user journey and record the evidence.
+
+Good practice checklist:
+1. Use approved access and follow change controls.
+2. Record timestamps with timezone and preserve reference identifiers.
+3. Separate facts, assumptions, and hypotheses.
+4. Communicate in concise, audience-appropriate language.
+5. Validate the outcome and update the knowledge base.
+6. Protect customer, employee, and confidential information.",privacy
